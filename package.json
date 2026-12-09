@@ -1,0 +1,29 @@
+{
+  "name": "2026-ai-gate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Базовая презентация Вебпрактик на Open Slide",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "open-slide dev",
+    "dev": "open-slide dev",
+    "build": "open-slide build",
+    "preview": "open-slide preview",
+    "sync:skills": "open-slide sync:skills",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@open-slide/core": "2.6.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "typescript": "^5.9.3"
+  }
+}
