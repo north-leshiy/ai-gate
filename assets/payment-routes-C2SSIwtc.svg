@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1696" height="544" viewBox="0 0 1696 544" role="img" aria-labelledby="title description">
+  <title id="title">Три маршрута оплаты и вызовов моделей</title>
+  <desc id="description">Корпоративный API оплачивает компания, личную подписку оплачивает сотрудник с компенсацией от компании, а пул подписок подключается к приложениям через шлюз.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; fill: #17202c; }
+    .lane { fill: #f3f6fa; stroke: #dfe4eb; stroke-width: 2; }
+    .divider { stroke: #d5deea; stroke-width: 2; }
+    .lane-title { font-size: 32px; font-weight: 700; }
+    .node { fill: #fff; stroke: #c9d6e5; stroke-width: 2; }
+    .destination { fill: #e7f0fc; stroke: #afc7e5; }
+    .node-label { font-size: 32px; font-weight: 700; text-anchor: middle; }
+    .route { fill: none; stroke: #1657a5; stroke-width: 3; stroke-linecap: round; marker-end: url(#arrow); }
+    .route-label { fill: #1657a5; font-size: 26px; font-weight: 700; text-anchor: middle; }
+    .detail { fill: #405269; font-size: 28px; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2l8 4-8 4" fill="none" stroke="#1657a5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g>
+    <rect class="lane" x="1" y="1" width="1694" height="170" rx="16"/>
+    <path class="divider" d="M376 24v124"/>
+    <text class="lane-title" x="30" y="96">Корпоративный API</text>
+
+    <rect class="node" x="407" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="545" y="96">Компания</text>
+    <path class="route" d="M699 85h672"/>
+    <text class="route-label" x="1035" y="37">Оплата по потреблению</text>
+    <rect class="node destination" x="1387" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="1525" y="96">Провайдер API</text>
+    <text class="detail" x="407" y="150">Шлюз распределяет расходы по сценариям.</text>
+  </g>
+
+  <g transform="translate(0 186)">
+    <rect class="lane" x="1" y="1" width="1694" height="170" rx="16"/>
+    <path class="divider" d="M376 24v124"/>
+    <text class="lane-title" x="30" y="96">Личная подписка</text>
+
+    <rect class="node" x="407" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="545" y="96">Компания</text>
+    <path class="route" d="M699 85h182"/>
+    <text class="route-label" x="790" y="37">Компенсация</text>
+    <rect class="node" x="897" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="1035" y="96">Сотрудник</text>
+    <path class="route" d="M1189 85h182"/>
+    <text class="route-label" x="1280" y="37">Оплата подписки</text>
+    <rect class="node destination" x="1387" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="1525" y="96">Провайдер</text>
+    <text class="detail" x="407" y="150">Совместимый клиент может использовать корпоративный прокси с разрешения провайдера.</text>
+  </g>
+
+  <g transform="translate(0 372)">
+    <rect class="lane" x="1" y="1" width="1694" height="170" rx="16"/>
+    <path class="divider" d="M376 24v124"/>
+    <text class="lane-title" x="30" y="96">Пул подписок</text>
+
+    <rect class="node" x="407" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="545" y="96">Приложения</text>
+    <path class="route" d="M699 85h182"/>
+    <text class="route-label" x="790" y="37">Единый API</text>
+    <rect class="node" x="897" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="1035" y="96">Шлюз</text>
+    <path class="route" d="M1189 85h182"/>
+    <text class="route-label" x="1280" y="37">Вызовы</text>
+    <rect class="node destination" x="1387" y="54" width="276" height="62" rx="12"/>
+    <text class="node-label" x="1525" y="96">Пул подписок</text>
+    <text class="detail" x="407" y="150">Расходы могут снизиться. Без разрешения провайдера возможна блокировка.</text>
+  </g>
+</svg>
